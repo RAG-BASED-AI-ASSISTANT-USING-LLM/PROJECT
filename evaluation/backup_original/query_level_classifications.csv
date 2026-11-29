@@ -1,0 +1,81 @@
+id,query,actual_relevant,expected_subject,std_top_score,std_top_subject,std_prediction,std_class,hyb_top_score,hyb_top_subject,hyb_prediction,hyb_class
+Q01,What is an intelligent agent in artificial intelligence?,True,CST401,0.8465,CST401,True,TP,0.9984,CST401,True,TP
+Q02,Explain the PEAS description of an automated taxi driver agent.,True,CST401,0.7792,CST401,True,TP,0.9983,CST401,True,TP
+Q03,What is the Vacuum World problem in AI?,True,CST401,0.8018,CST401,True,TP,0.9981,CST401,True,TP
+Q04,What is the 8-Queens problem formulation?,True,CST401,0.8727,CST401,True,TP,1.0,CST401,True,TP
+Q05,Explain uninformed search strategies: Breadth-First Search and Depth-First Search.,True,CST401,0.862,CST401,True,TP,0.9999,CST401,True,TP
+Q06,What is heuristic function and what makes a heuristic admissible in A* search?,True,CST401,0.8322,CST401,True,TP,0.9996,CST401,True,TP
+Q07,Explain the A* search algorithm and its optimality.,True,CST401,0.8021,CST401,True,TP,0.9998,CST401,True,TP
+Q08,What is the Minimax algorithm in game playing?,True,CST401,0.8877,CST401,True,TP,0.9999,CST401,True,TP
+Q09,Explain Alpha-Beta pruning with an example.,True,CST401,0.8587,CST401,True,TP,0.9989,CST401,True,TP
+Q10,What is Propositional Logic in knowledge representation?,True,CST401,0.87,CST401,True,TP,0.9999,CST401,True,TP
+Q11,Explain the Resolution refutation algorithm in propositional logic.,True,CST401,0.8497,CST401,True,TP,0.9996,CST401,True,TP
+Q12,What is Forward Chaining and Backward Chaining in inference engines?,True,CST401,0.8707,CST401,True,TP,0.9999,CST401,True,TP
+Q13,Explain the concept of First Order Predicate Logic (FOL).,True,CST401,0.8936,CST401,True,TP,0.9999,CST401,True,TP
+Q14,What is Unification algorithm in First Order Logic?,True,CST401,0.8572,CST401,True,TP,0.9987,CST401,True,TP
+Q15,Explain Hill Climbing search and local maxima problem.,True,CST401,0.7516,CST401,True,TP,0.1919,CST401,False,FN
+Q16,What is Environmental Impact Assessment (EIA) and its primary objectives?,True,CET415,0.9024,CET415,True,TP,0.9999,CET415,True,TP
+Q17,What are the major steps involved in the EIA process?,True,CET415,0.7666,CET415,True,TP,0.988,CET415,True,TP
+Q18,Explain the Scoping process in Environmental Impact Assessment.,True,CET415,0.8025,CET415,True,TP,0.9942,CET415,True,TP
+Q19,Explain the Baseline Data collection in environmental impact studies.,True,CET415,0.776,CET415,True,TP,0.9995,CET415,True,TP
+Q20,What is the Ad-hoc method of EIA impact identification?,True,CET415,0.813,CET415,True,TP,0.9997,CET415,True,TP
+Q21,Explain the Matrix method of EIA and the Leopold Matrix.,True,CET415,0.7592,CET415,True,TP,0.9987,CET415,True,TP
+Q22,What is the Network method in Environmental Impact Assessment?,True,CET415,0.8095,CET415,True,TP,0.9997,CET415,True,TP
+Q23,Explain the Overlay method using GIS in environmental assessment.,True,CET415,0.8425,CET415,True,TP,0.9991,CET415,True,TP
+Q24,What is Public Hearing in the EIA process and its significance?,True,CET415,0.7774,CET415,True,TP,0.9999,CET415,True,TP
+Q25,What is an Environmental Management Plan (EMP)?,True,CET415,0.9254,CET415,True,TP,1.0,CET415,True,TP
+Q26,Explain the difference between Rapid EIA and Comprehensive EIA.,True,CET415,0.9016,CET415,True,TP,1.0,CET415,True,TP
+Q27,What are the mitigation measures in Environmental Impact Assessment?,True,CET415,0.8129,CET415,True,TP,0.9999,CET415,True,TP
+Q28,Explain Air Quality Impact Assessment methodology.,True,CET415,0.8477,CET415,True,TP,0.9999,CET415,True,TP
+Q29,What is Environmental Clearance procedure according to EIA notification?,True,CET415,0.844,CET415,True,TP,0.9997,CET415,True,TP
+Q30,What is Terms of Reference (TOR) in Environmental Impact Assessment?,True,CET415,0.8282,CET415,True,TP,0.9995,CET415,True,TP
+Q31,What is the difference between client-side scripting and server-side scripting?,True,CST463,0.8609,CST463,True,TP,0.9993,CST463,True,TP
+Q32,"Explain the CSS Box Model with content, padding, border, and margin.",True,CST463,0.9251,CST463,True,TP,1.0,CST463,True,TP
+Q33,"What are the differences between inline, embedded, and external CSS?",True,CST463,0.8351,CST463,True,TP,0.9679,CST463,True,TP
+Q34,"Explain CSS Selectors: class, id, attribute, and pseudo-class selectors.",True,CST463,0.8817,CST463,True,TP,0.9997,CST463,True,TP
+Q35,What is the WebSocket protocol and how does it differ from HTTP?,True,CST463,0.7802,CST463,True,TP,0.9536,CST463,True,TP
+Q36,Explain Document Object Model (DOM) and DOM tree navigation in JavaScript.,True,CST463,0.8613,CST463,True,TP,0.9996,CST463,True,TP
+Q37,What is event bubbling and event capturing in JavaScript?,True,CST463,0.7477,CST463,True,TP,0.9721,CST463,True,TP
+Q38,Explain HTML5 semantic tags and their advantages.,True,CST463,0.7837,CST463,True,TP,0.9972,CST463,True,TP
+Q39,What are JavaScript Promises and async/await syntax?,True,CST463,0.699,CST463,True,TP,0.3542,CST463,False,FN
+Q40,Explain Cookies vs LocalStorage vs SessionStorage in web applications.,True,CST463,0.8009,CST463,True,TP,0.9937,CST463,True,TP
+Q41,What is AJAX and how is XMLHttpRequest used?,True,CST463,0.7438,CST463,True,TP,0.3363,CST463,False,FN
+Q42,Explain Cross-Origin Resource Sharing (CORS) mechanism.,True,CST463,0.6884,CST463,True,TP,0.3501,CST463,False,FN
+Q43,What is CSS Flexbox layout model and main alignment properties?,True,CST463,0.7537,CST463,True,TP,0.477,CST401,False,FN
+Q44,Explain RESTful API architecture principles for web services.,True,CST463,0.7064,CST463,True,TP,0.35,CST463,False,FN
+Q45,What is the HTML5 Canvas element and its drawing context?,True,CST463,0.7342,CST463,True,TP,0.8826,CST463,True,TP
+Q46,What are the Four's of Safety in industrial safety engineering?,True,MCN401,0.8376,MCN401,True,TP,0.9998,MCN401,True,TP
+Q47,Explain Heinrich's Domino Theory of accident causation.,True,MCN401,0.8663,MCN401,True,TP,0.9999,MCN401,True,TP
+Q48,What is the difference between an Unsafe Act and an Unsafe Condition?,True,MCN401,0.8522,MCN401,True,TP,1.0,MCN401,True,TP
+Q49,Explain the Epidemiological Theory of accident causation.,True,MCN401,0.8624,MCN401,True,TP,0.9999,MCN401,True,TP
+Q50,What are machine safeguarding principles and types of machine guards?,True,MCN401,0.8626,MCN401,True,TP,0.9999,MCN401,True,TP
+Q51,Explain Job Safety Analysis (JSA) procedure in industries.,True,MCN401,0.7454,MCN401,True,TP,0.2842,MCN401,False,FN
+Q52,What is Hazard Identification and Risk Assessment (HIRA)?,True,MCN401,0.7415,CET415,False,FN,0.9789,MCN401,True,TP
+Q53,Explain Personal Protective Equipment (PPE) categories and usage.,True,MCN401,0.8665,MCN401,True,TP,0.8412,MCN401,True,TP
+Q54,What is the procedure for industrial accident investigation?,True,MCN401,0.0,,False,FN,0.4225,MCN401,False,FN
+Q55,Explain OSHA standards and statutory safety regulations.,True,MCN401,0.0,,False,FN,0.8404,MCN401,True,TP
+Q56,"What are fire prevention, classes of fire, and fire protection equipment?",True,MCN401,0.0,,False,FN,0.9893,MCN401,True,TP
+Q57,Explain electrical safety hazards and preventive measures in factories.,True,MCN401,0.7584,MCN401,True,TP,0.9989,MCN401,True,TP
+Q58,What is ergonomics in industrial safety and workplace design?,True,MCN401,0.0,,False,FN,0.9986,MCN401,True,TP
+Q59,Explain the elements of an Occupational Health and Safety Management System (OHSMS).,True,MCN401,0.7052,MCN401,True,TP,0.3506,MCN401,False,FN
+Q60,What is a Safety Audit and what are its objectives in a factory?,True,MCN401,0.7583,MCN401,True,TP,0.8243,MCN401,True,TP
+Q61,Explain the two-phase commit protocol in distributed database transactions.,False,,0.703,CST401,True,FP,0.1914,CST401,False,TN
+Q62,What is quantum chromodynamics and gluon interaction in particle physics?,False,,0.6105,CST401,True,FP,0.1913,CST401,False,TN
+Q63,How does the Carnot cycle calculate thermal efficiency in internal combustion engines?,False,,0.6278,CET415,True,FP,0.3501,MCN401,False,TN
+Q64,Explain Byzantine fault tolerance and practical PBFT consensus algorithm.,False,,0.689,CST401,True,FP,0.1913,CST401,False,TN
+Q65,What was the feudal land tenure system in medieval Western Europe?,False,,0.5421,MCN401,True,FP,0.35,CST401,False,TN
+Q66,Explain the light-independent Calvin cycle reactions in photosynthesis.,False,,0.6194,CST401,True,FP,0.1913,CST401,False,TN
+Q67,How does Keynesian economic theory explain aggregate demand during recessions?,False,,0.669,CST401,True,FP,0.3501,CST401,False,TN
+Q68,What is the structure and replication mechanism of retroviruses like HIV?,False,,0.5891,CST401,True,FP,0.1913,CST401,False,TN
+Q69,Explain the sliding filament theory of skeletal muscle contraction.,False,,0.6311,MCN401,True,FP,0.1913,MCN401,False,TN
+Q70,What were the diplomatic causes leading to the outbreak of the Peloponnesian War?,False,,0.5608,CST401,True,FP,0.1913,CST401,False,TN
+Q71,How do plate tectonics cause deep-focus subduction zone earthquakes?,False,,0.5994,MCN401,True,FP,0.1913,MCN401,False,TN
+Q72,Explain the manufacture of Portland cement by the dry process in chemical engineering.,False,,0.6649,MCN401,True,FP,0.3504,MCN401,False,TN
+Q73,What is the Black-Scholes option pricing partial differential equation in finance?,False,,0.6307,CST401,True,FP,0.3297,CST401,False,TN
+Q74,Explain compiler instruction scheduling and loop unrolling for VLIW processors.,False,,0.6941,CST463,True,FP,0.35,CST463,False,TN
+Q75,What is supersonic flow and normal shock wave formation in compressible aerodynamics?,False,,0.6121,MCN401,True,FP,0.1913,MCN401,False,TN
+Q76,hello,False,,0.6453,CST463,True,FP,0.9809,CST463,True,FP
+Q77,how are you today,False,,0.5812,CET415,True,FP,0.9993,CST463,True,FP
+Q78,tell me a funny joke about engineering,False,,0.6231,MCN401,True,FP,0.3503,CST401,False,TN
+Q79,who is the current prime minister of Australia,False,,0.5663,CST401,True,FP,0.35,CST401,False,TN
+Q80,write me a poem about the sunrise,False,,0.5947,CET415,True,FP,0.35,CST401,False,TN

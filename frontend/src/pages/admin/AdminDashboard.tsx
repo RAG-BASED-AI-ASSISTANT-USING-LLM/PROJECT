@@ -1,0 +1,379 @@
+import React, { useEffect, useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { api } from '../../services/api';
+import { Icon } from '../../components/Icons';
+import type { AdminStats, ContentHealthResponse, RAGOverview } from '../../types';
+
+export default function AdminDashboard() {
+  const navigate = useNavigate();
+  const [stats, setStats] = useState<AdminStats | null>(null);
+  const [health, setHealth] = useState<ContentHealthResponse | null>(null);
+  const [ragOverview, setRagOverview] = useState<RAGOverview | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    let isMounted = true;
+    async function loadData() {
+      try {
+        const [statsData, healthData, ragData] = await Promise.all([
+          api.admin.getStats(),
+          api.admin.getContentHealth().catch(() => null),
+          api.admin.getRAGOverview().catch(() => null),
+        ]);
+        if (isMounted) {
+          setStats(statsData);
+          setHealth(healthData);
+          setRagOverview(ragData);
+        }
+      } catch (err) {
+        if (isMounted) setError(err instanceof Error ? err.message : 'Failed to load dashboard data');
+      } finally {
+        if (isMounted) setLoading(false);
+      }
+    }
+    loadData();
+    return () => {
+      isMounted = false;
+    };
+  }, []);
+
+  const totalIssues = (health?.issues?.duplicate_candidates ?? 0) + (health?.issues?.outdated_candidates ?? 0);
+
+  return (
+    <>
+      <div className="page-heading">
+        <div>
+          <span className="eyebrow">ADMINISTRATION</span>
+          <h1>Admin Dashboard</h1>
+          <p>Manage KTU academic curriculum, knowledge base health, and cloud-hosted PDF documents.</p>
+        </div>
+        <div style={{ display: 'flex', gap: 10 }}>
+          <button className="outline-btn" onClick={() => navigate('/admin/rag')}>
+            <Icon name="brain" size={16} />
+            <span>RAG Intelligence</span>
+          </button>
+          <button className="outline-btn" onClick={() => navigate('/admin/subjects')}>
+            <Icon name="subjects" size={16} />
+            <span>Manage Subjects</span>
+          </button>
+          <button className="primary-btn" onClick={() => navigate('/admin/documents')}>
+            <Icon name="file" size={16} />
+            <span>Manage Documents</span>
+          </button>
+        </div>
+      </div>
+
+      {error && (
+        <div style={{ padding: '12px 16px', background: 'rgba(255, 69, 58, 0.12)', border: '1px solid var(--danger)', borderRadius: 12, color: 'var(--danger)', marginBottom: 20, fontSize: 13 }}>
+          {error}
+        </div>
+      )}
+
+      {/* Primary Metrics Grid */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16, marginBottom: 24 }}>
+        <div className="metric-card" style={{ cursor: 'pointer' }} onClick={() => navigate('/admin/subjects')}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <span style={{ fontSize: 13, color: 'var(--muted)', fontWeight: 600 }}>Total Subjects</span>
+            <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(22, 131, 255, 0.14)', display: 'grid', placeItems: 'center', color: 'var(--blue)' }}>
+              <Icon name="subjects" size={18} />
+            </div>
+          </div>
+          <b style={{ fontSize: 32, margin: '8px 0 4px' }}>{loading ? '...' : stats?.total_subjects ?? 0}</b>
+          <small style={{ color: 'var(--blue)' }}>Active KTU curriculum courses</small>
+        </div>
+
+        <div className="metric-card" style={{ cursor: 'pointer' }} onClick={() => navigate('/admin/documents')}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <span style={{ fontSize: 13, color: 'var(--muted)', fontWeight: 600 }}>Total Documents</span>
+            <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(43, 212, 119, 0.14)', display: 'grid', placeItems: 'center', color: 'var(--green)' }}>
+              <Icon name="file" size={18} />
+            </div>
+          </div>
+          <b style={{ fontSize: 32, margin: '8px 0 4px' }}>{loading ? '...' : stats?.total_documents ?? 0}</b>
+          <small style={{ color: 'var(--green)' }}>Cloud PDF objects stored</small>
+        </div>
+
+        <div className="metric-card">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <span style={{ fontSize: 13, color: 'var(--muted)', fontWeight: 600 }}>Lecture Notes</span>
+            <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(168, 85, 247, 0.14)', display: 'grid', placeItems: 'center', color: '#a855f7' }}>
+              <Icon name="sparkles" size={18} />
+            </div>
+          </div>
+          <b style={{ fontSize: 32, margin: '8px 0 4px' }}>{loading ? '...' : stats?.by_type?.notes ?? 0}</b>
+          <small style={{ color: 'var(--muted)' }}>Module study materials</small>
+        </div>
+
+        <div className="metric-card">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <span style={{ fontSize: 13, color: 'var(--muted)', fontWeight: 600 }}>PYQ Papers</span>
+            <div style={{ width: 34, height: 34, borderRadius: 10, background: 'rgba(255, 159, 10, 0.14)', display: 'grid', placeItems: 'center', color: '#ff9f0a' }}>
+              <Icon name="target" size={18} />
+            </div>
+          </div>
+          <b style={{ fontSize: 32, margin: '8px 0 4px' }}>{loading ? '...' : stats?.by_type?.pyq ?? 0}</b>
+          <small style={{ color: 'var(--muted)' }}>Previous university questions</small>
+        </div>
+      </div>
+
+      {/* Phase 7A: Knowledge Base Content Health Cards */}
+      {health && (
+        <div style={{ marginBottom: 24 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <Icon name="sparkles" size={16} />
+              <h2 style={{ fontSize: 16, fontWeight: 700, margin: 0 }}>Academic Content Health & Vector Quality</h2>
+            </div>
+            <span style={{ fontSize: 12, color: 'var(--muted)' }}>
+              Success Rate: <strong>{(health.summary.processing_success_rate * 100).toFixed(1)}%</strong>
+            </span>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16 }}>
+            {/* Documents Readiness Status */}
+            <div className="metric-card" style={{ background: 'var(--panel)', border: '1px solid var(--line)' }}>
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Documents Health</span>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, margin: '8px 0 4px' }}>
+                <b style={{ fontSize: 28, color: 'var(--green)' }}>{health.documents.completed}</b>
+                <span style={{ fontSize: 13, color: 'var(--muted)' }}>/ {health.documents.total} completed</span>
+              </div>
+              <div style={{ fontSize: 12, display: 'flex', gap: 12, marginTop: 4 }}>
+                <span style={{ color: health.documents.processing > 0 ? 'var(--blue)' : 'var(--muted)' }}>
+                  {health.documents.processing} processing
+                </span>
+                <span style={{ color: health.documents.failed > 0 ? 'var(--danger)' : 'var(--muted)' }}>
+                  {health.documents.failed} failed
+                </span>
+              </div>
+            </div>
+
+            {/* Knowledge Chunks & Vector Index */}
+            <div className="metric-card" style={{ background: 'var(--panel)', border: '1px solid var(--line)' }}>
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Knowledge Chunks</span>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, margin: '8px 0 4px' }}>
+                <b style={{ fontSize: 28, color: 'var(--blue)' }}>{health.chunks.embedded}</b>
+                <span style={{ fontSize: 13, color: 'var(--muted)' }}>/ {health.chunks.total} embedded</span>
+              </div>
+              <small style={{ color: 'var(--muted)' }}>
+                {health.summary.documents_without_chunks} docs without chunks
+              </small>
+            </div>
+
+            {/* Subjects Coverage */}
+            <div className="metric-card" style={{ background: 'var(--panel)', border: '1px solid var(--line)' }}>
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Subject Coverage</span>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, margin: '8px 0 4px' }}>
+                <b style={{ fontSize: 28, color: '#a855f7' }}>{health.subjects.with_content}</b>
+                <span style={{ fontSize: 13, color: 'var(--muted)' }}>with content</span>
+              </div>
+              <small style={{ color: health.subjects.without_content > 0 ? 'var(--muted)' : 'var(--green)' }}>
+                {health.subjects.without_content} empty subjects
+              </small>
+            </div>
+
+            {/* Quality Issues / Attention */}
+            <div
+              className="metric-card"
+              style={{
+                background: totalIssues > 0 ? 'rgba(255, 159, 10, 0.08)' : 'var(--panel)',
+                border: totalIssues > 0 ? '1px solid rgba(255, 159, 10, 0.3)' : '1px solid var(--line)',
+                cursor: 'pointer',
+              }}
+              onClick={() => navigate('/admin/documents?quality=issues')}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <span style={{ fontSize: 12, color: totalIssues > 0 ? '#ff9f0a' : 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>
+                  Issues & Candidates
+                </span>
+                {totalIssues > 0 && (
+                  <span style={{ fontSize: 11, background: '#ff9f0a', color: '#fff', padding: '2px 8px', borderRadius: 999, fontWeight: 700 }}>
+                    ATTENTION
+                  </span>
+                )}
+              </div>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, margin: '8px 0 4px' }}>
+                <b style={{ fontSize: 28, color: totalIssues > 0 ? '#ff9f0a' : 'var(--green)' }}>
+                  {totalIssues}
+                </b>
+                <span style={{ fontSize: 13, color: 'var(--muted)' }}>flagged items</span>
+              </div>
+              <div style={{ fontSize: 12, display: 'flex', gap: 10, marginTop: 4 }}>
+                <span style={{ color: 'var(--muted)' }}>{health.issues.duplicate_candidates} duplicates</span>
+                <span style={{ color: 'var(--muted)' }}>{health.issues.outdated_candidates} outdated</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Phase 7B: RAG Quality, Evaluation & Intelligence Section */}
+      {ragOverview && (
+        <div style={{ marginBottom: 24 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <Icon name="brain" size={16} />
+              <h2 style={{ fontSize: 16, fontWeight: 700, margin: 0 }}>RAG Quality & Retrieval Intelligence</h2>
+            </div>
+            <button
+              onClick={() => navigate('/admin/rag')}
+              style={{
+                background: 'transparent',
+                border: 'none',
+                color: 'var(--blue)',
+                fontSize: 12,
+                fontWeight: 600,
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                gap: 4,
+              }}
+            >
+              <span>View RAG Analytics & Benchmarks</span>
+              <Icon name="chevronRight" size={14} />
+            </button>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 16 }}>
+            {/* Evaluated Queries */}
+            <div
+              className="metric-card"
+              style={{ background: 'var(--panel)', border: '1px solid var(--line)', cursor: 'pointer' }}
+              onClick={() => navigate('/admin/rag')}
+            >
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Evaluated Queries</span>
+              <b style={{ fontSize: 28, margin: '8px 0 4px', color: 'var(--text)' }}>
+                {ragOverview.total_evaluated_queries}
+              </b>
+              <small style={{ color: 'var(--blue)' }}>Audited requests</small>
+            </div>
+
+            {/* Grounded Queries */}
+            <div
+              className="metric-card"
+              style={{ background: 'var(--panel)', border: '1px solid var(--line)', cursor: 'pointer' }}
+              onClick={() => navigate('/admin/rag')}
+            >
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Grounded Queries</span>
+              <b style={{ fontSize: 28, margin: '8px 0 4px', color: 'var(--green)' }}>
+                {ragOverview.grounded_queries}
+              </b>
+              <small style={{ color: 'var(--green)' }}>
+                {ragOverview.total_evaluated_queries ? ((ragOverview.grounded_queries / ragOverview.total_evaluated_queries) * 100).toFixed(0) : 0}% grounded
+              </small>
+            </div>
+
+            {/* Insufficient / Rejected */}
+            <div
+              className="metric-card"
+              style={{ background: 'var(--panel)', border: '1px solid var(--line)', cursor: 'pointer' }}
+              onClick={() => navigate('/admin/rag')}
+            >
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Insufficient / Rejected</span>
+              <b style={{ fontSize: 28, margin: '8px 0 4px', color: '#ff9f0a' }}>
+                {ragOverview.insufficient_context_queries + ragOverview.rejected_queries}
+              </b>
+              <small style={{ color: 'var(--muted)' }}>
+                {ragOverview.insufficient_context_queries} insufficient · {ragOverview.rejected_queries} rejected
+              </small>
+            </div>
+
+            {/* Avg Retrieval Latency */}
+            <div className="metric-card" style={{ background: 'var(--panel)', border: '1px solid var(--line)' }}>
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Avg Latency</span>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 6, margin: '8px 0 4px' }}>
+                <b style={{ fontSize: 26, color: 'var(--blue)' }}>{ragOverview.average_retrieval_latency_ms.toFixed(0)}</b>
+                <span style={{ fontSize: 12, color: 'var(--muted)' }}>ms search</span>
+              </div>
+              <small style={{ color: 'var(--muted)' }}>
+                {ragOverview.average_llm_latency_ms.toFixed(0)} ms LLM
+              </small>
+            </div>
+
+            {/* Avg Top Score */}
+            <div className="metric-card" style={{ background: 'var(--panel)', border: '1px solid var(--line)' }}>
+              <span style={{ fontSize: 12, color: 'var(--muted)', fontWeight: 600, textTransform: 'uppercase' }}>Avg Retrieval Score</span>
+              <b style={{ fontSize: 28, margin: '8px 0 4px', color: '#a855f7' }}>
+                {ragOverview.average_top_retrieval_score.toFixed(3)}
+              </b>
+              <small style={{ color: 'var(--muted)' }}>
+                {ragOverview.unique_documents_used} docs used
+              </small>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Cloud & System Status Section */}
+      <div className="settings-grid" style={{ marginTop: 24 }}>
+        <section className="settings-card">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 14 }}>
+            <div style={{ width: 40, height: 40, borderRadius: 12, background: 'rgba(22, 131, 255, 0.14)', display: 'grid', placeItems: 'center', color: 'var(--blue)' }}>
+              <Icon name="database" size={20} />
+            </div>
+            <div>
+              <h3 style={{ margin: 0, fontSize: 16 }}>Cloud Object Storage Foundation</h3>
+              <p style={{ margin: 0, fontSize: 12, color: 'var(--muted)' }}>PostgreSQL Metadata + S3/Supabase Storage</p>
+            </div>
+          </div>
+          <div style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.6, borderTop: '1px solid var(--line)', paddingTop: 14 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '6px 0' }}>
+              <span>Target Bucket:</span>
+              <strong style={{ color: 'var(--text)' }}>ktu-documents</strong>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '6px 0' }}>
+              <span>Storage Provider:</span>
+              <strong style={{ color: 'var(--green)' }}>Cloud Storage Ready</strong>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '6px 0' }}>
+              <span>Allowed Upload Format:</span>
+              <strong style={{ color: 'var(--text)' }}>PDF only (.pdf)</strong>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '6px 0' }}>
+              <span>Max Upload Limit:</span>
+              <strong style={{ color: 'var(--text)' }}>25 MB per document</strong>
+            </div>
+          </div>
+        </section>
+
+        <section className="settings-card">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 14 }}>
+            <div style={{ width: 40, height: 40, borderRadius: 12, background: 'rgba(43, 212, 119, 0.14)', display: 'grid', placeItems: 'center', color: 'var(--green)' }}>
+              <Icon name="graduation" size={20} />
+            </div>
+            <div>
+              <h3 style={{ margin: 0, fontSize: 16 }}>Quick Administrative Actions</h3>
+              <p style={{ margin: 0, fontSize: 12, color: 'var(--muted)' }}>Direct management shortcuts</p>
+            </div>
+          </div>
+          <div style={{ display: 'grid', gap: 10, borderTop: '1px solid var(--line)', paddingTop: 14 }}>
+            <Link to="/admin/subjects" className="setting-row" style={{ textDecoration: 'none' }}>
+              <span>
+                <Icon name="subjects" />
+                <b>Subject Curriculum</b>
+                <small>Add, update, or remove subjects for CSE S7 and future semesters.</small>
+              </span>
+              <Icon name="chevronRight" size={16} />
+            </Link>
+            <Link to="/admin/documents" className="setting-row" style={{ textDecoration: 'none' }}>
+              <span>
+                <Icon name="file" />
+                <b>Academic Documents Quality</b>
+                <small>Inspect document readiness, STAIR metadata, and reprocess safely.</small>
+              </span>
+              <Icon name="chevronRight" size={16} />
+            </Link>
+            <Link to="/admin/rag" className="setting-row" style={{ textDecoration: 'none' }}>
+              <span>
+                <Icon name="brain" />
+                <b>RAG Observability & Evaluation</b>
+                <small>Inspect retrieval scores, latency percentiles, failure queries, and run benchmarks.</small>
+              </span>
+              <Icon name="chevronRight" size={16} />
+            </Link>
+          </div>
+        </section>
+      </div>
+    </>
+  );
+}

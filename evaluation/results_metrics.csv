@@ -1,0 +1,11 @@
+Metric,Standard_RAG,Hybrid_RAG,Delta,Percentage_Improvement
+TP,55,51,-4,N/A
+FP,20,2,-18,N/A
+FN,5,9,4,N/A
+TN,0,18,18,N/A
+Total,80,80,0,N/A
+Precision,0.7333,0.9623,+0.2290,+31.23%
+Recall,0.9167,0.85,-0.0667,-7.28%
+Specificity,0.0,0.9,+0.9000,+0.00%
+F1,0.8148,0.9027,+0.0879,+10.79%
+Accuracy,0.6875,0.8625,+0.1750,+25.45%

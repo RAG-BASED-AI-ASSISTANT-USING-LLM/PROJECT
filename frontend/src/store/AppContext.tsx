@@ -1,0 +1,221 @@
+import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { api, apiCache, invalidateAppCaches } from '../services/api';
+import { authStorage } from '../services/auth';
+import type { Theme, User } from '../types';
+
+type AppContextValue = {
+  theme: Theme;
+  toggleTheme: () => void;
+  sidebarOpen: boolean;
+  setSidebarOpen: (v: boolean) => void;
+  semester: string;
+  setSemester: (v: string) => void;
+  points: number;
+  addPoints: (n: number) => void;
+  refreshPoints: () => Promise<void>;
+  pointHistoryOpen: boolean;
+  setPointHistoryOpen: (v: boolean) => void;
+  user: User | null;
+  isAuthenticated: boolean;
+  authLoading: boolean;
+  authModalOpen: boolean;
+  setAuthModalOpen: (v: boolean) => void;
+  login: (identifier: string, password: string) => Promise<void>;
+  register: (username: string, email: string, password: string) => Promise<void>;
+  logout: () => void;
+  updateSemester: (v: string) => Promise<void>;
+};
+
+const AppContext = createContext<AppContextValue | null>(null);
+
+export function AppProvider({ children }: { children: ReactNode }) {
+  const [theme, setTheme] = useState<Theme>(() => {
+    const saved = (localStorage.getItem('ktu-theme') as Theme) || 'dark';
+    if (typeof document !== 'undefined') {
+      document.documentElement.dataset.theme = saved;
+    }
+    return saved;
+  });
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [semester, setSemester] = useState('S7 CSE');
+  const [points, setPoints] = useState(0);
+  const [user, setUser] = useState<User | null>(() => {
+    const token = authStorage.getToken();
+    if (!token) return null;
+    return authStorage.getUser();
+  });
+  const [authLoading, setAuthLoading] = useState(() => {
+    const token = authStorage.getToken();
+    const cachedUser = authStorage.getUser();
+    return Boolean(token && !cachedUser);
+  });
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [pointHistoryOpen, setPointHistoryOpen] = useState(false);
+
+  // Sync theme
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem('ktu-theme', theme);
+  }, [theme]);
+
+  const refreshPoints = async () => {
+    try {
+      const me = await api.auth.me();
+      if (typeof me.total_points === 'number') {
+        setPoints(me.total_points);
+      }
+    } catch {
+      // Keep existing points if offline
+    }
+  };
+
+  // Check existing session on boot
+  useEffect(() => {
+    let canceled = false;
+    async function restoreSession() {
+      const token = authStorage.getToken();
+      if (!token) {
+        setAuthLoading(false);
+        return;
+      }
+
+      // 1. Instant hydration: if cached user exists, render immediately without blocking
+      const cachedUser = authStorage.getUser();
+      if (cachedUser) {
+        setUser(cachedUser);
+        const semDisplay = cachedUser.active_semester.includes('CSE')
+          ? cachedUser.active_semester
+          : `${cachedUser.active_semester} ${cachedUser.branch || 'CSE'}`;
+        setSemester(semDisplay);
+        if (typeof cachedUser.total_points === 'number') {
+          setPoints(cachedUser.total_points);
+        }
+        setAuthLoading(false);
+      }
+
+      // 2. Validate/refresh session in background
+      try {
+        const currentUser = await api.auth.me();
+        if (canceled) return;
+        setUser(currentUser);
+        authStorage.setUser(currentUser);
+        const semDisplay = currentUser.active_semester.includes('CSE')
+          ? currentUser.active_semester
+          : `${currentUser.active_semester} ${currentUser.branch || 'CSE'}`;
+        setSemester(semDisplay);
+        if (typeof currentUser.total_points === 'number') {
+          setPoints(currentUser.total_points);
+        }
+      } catch (err: unknown) {
+        if (canceled) return;
+        // Only clear authentication if explicitly unauthorized/expired (401)
+        // Never clear authentication on network drop or temporary server delay!
+        const errMsg = err instanceof Error ? err.message.toLowerCase() : String(err).toLowerCase();
+        const isUnauthorized =
+          errMsg.includes('401') ||
+          errMsg.includes('expired') ||
+          errMsg.includes('credentials') ||
+          errMsg.includes('unauthorized');
+
+        if (isUnauthorized) {
+          apiCache.clear();
+          authStorage.clearToken();
+          setUser(null);
+          setPoints(0);
+        }
+      } finally {
+        if (!canceled) {
+          setAuthLoading(false);
+        }
+      }
+    }
+    restoreSession();
+    return () => {
+      canceled = true;
+    };
+  }, []);
+
+  const login = async (identifier: string, password: string) => {
+    apiCache.clear();
+    const res = await api.auth.login({ username_or_email: identifier, password });
+    authStorage.setToken(res.access_token);
+    authStorage.setUser(res.user);
+    setUser(res.user);
+    const semDisplay = res.user.active_semester.includes('CSE')
+      ? res.user.active_semester
+      : `${res.user.active_semester} ${res.user.branch || 'CSE'}`;
+    setSemester(semDisplay);
+    if (typeof res.user.total_points === 'number') {
+      setPoints(res.user.total_points);
+    }
+    setAuthModalOpen(false);
+  };
+
+  const register = async (username: string, email: string, password: string) => {
+    apiCache.clear();
+    const res = await api.auth.register({ username, email, password });
+    authStorage.setToken(res.access_token);
+    authStorage.setUser(res.user);
+    setUser(res.user);
+    const semDisplay = res.user.active_semester.includes('CSE')
+      ? res.user.active_semester
+      : `${res.user.active_semester} ${res.user.branch || 'CSE'}`;
+    setSemester(semDisplay);
+    setAuthModalOpen(false);
+    setPoints(0);
+  };
+
+  const logout = () => {
+    apiCache.clear();
+    authStorage.clearToken();
+    setUser(null);
+    setPoints(0);
+  };
+
+  const updateSemester = async (newSemester: string) => {
+    setSemester(newSemester);
+    invalidateAppCaches();
+    if (user && authStorage.getToken()) {
+      try {
+        const updated = await api.profile.update({ active_semester: newSemester });
+        setUser((prev) => (prev ? { ...prev, active_semester: updated.active_semester } : null));
+      } catch (err) {
+        console.error('Failed to persist semester change to backend', err);
+      }
+    }
+  };
+
+  const value = useMemo(
+    () => ({
+      theme,
+      toggleTheme: () => setTheme((t) => (t === 'dark' ? 'light' : 'dark')),
+      sidebarOpen,
+      setSidebarOpen,
+      semester,
+      setSemester: updateSemester,
+      points,
+      addPoints: (n: number) => setPoints((p) => p + n),
+      refreshPoints,
+      user,
+      isAuthenticated: Boolean(user),
+      authLoading,
+      authModalOpen,
+      setAuthModalOpen,
+      pointHistoryOpen,
+      setPointHistoryOpen,
+      login,
+      register,
+      logout,
+      updateSemester,
+    }),
+    [theme, sidebarOpen, semester, points, user, authLoading, authModalOpen, pointHistoryOpen]
+  );
+
+  return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
+}
+
+export function useApp() {
+  const ctx = useContext(AppContext);
+  if (!ctx) throw new Error('useApp must be used inside AppProvider');
+  return ctx;
+}

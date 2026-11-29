@@ -1,0 +1,85 @@
+{
+  "dataset_metadata": {
+    "name": "PADAM Retrieval Evaluation Benchmark Dataset - KTU S7 B.Tech Curriculum",
+    "total_queries": 80,
+    "positive_queries": 60,
+    "negative_queries": 20,
+    "threshold": 0.5
+  },
+  "confusion_matrix_metrics": {
+    "standard_rag": {
+      "TP": 59,
+      "FP": 20,
+      "FN": 1,
+      "TN": 0,
+      "Total": 80,
+      "Precision": 0.7468,
+      "Recall": 0.9833,
+      "Specificity": 0.0,
+      "F1": 0.8489,
+      "Accuracy": 0.7375
+    },
+    "prod_hybrid_rag": {
+      "TP": 58,
+      "FP": 7,
+      "FN": 2,
+      "TN": 13,
+      "Total": 80,
+      "Precision": 0.8923,
+      "Recall": 0.9667,
+      "Specificity": 0.65,
+      "F1": 0.928,
+      "Accuracy": 0.8875
+    },
+    "adv_hybrid_rag": {
+      "TP": 51,
+      "FP": 2,
+      "FN": 9,
+      "TN": 18,
+      "Total": 80,
+      "Precision": 0.9623,
+      "Recall": 0.85,
+      "Specificity": 0.9,
+      "F1": 0.9027,
+      "Accuracy": 0.8625
+    }
+  },
+  "ranking_metrics": {
+    "standard_rag": {
+      "Hit_Rate@1": 0.9833,
+      "Hit_Rate@3": 1.0,
+      "Hit_Rate@5": 1.0,
+      "MRR": 0.9917,
+      "Precision@1": 0.9833,
+      "Precision@3": 0.9778,
+      "Precision@5": 0.9733,
+      "nDCG@1": 0.9833,
+      "nDCG@3": 0.9883,
+      "nDCG@5": 0.9942
+    },
+    "prod_hybrid_rag": {
+      "Hit_Rate@1": 0.9833,
+      "Hit_Rate@3": 1.0,
+      "Hit_Rate@5": 1.0,
+      "MRR": 0.9917,
+      "Precision@1": 0.9833,
+      "Precision@3": 0.9889,
+      "Precision@5": 0.9733,
+      "nDCG@1": 0.9833,
+      "nDCG@3": 0.9938,
+      "nDCG@5": 0.9938
+    },
+    "adv_hybrid_rag": {
+      "Hit_Rate@1": 0.9667,
+      "Hit_Rate@3": 1.0,
+      "Hit_Rate@5": 1.0,
+      "MRR": 0.9833,
+      "Precision@1": 0.9667,
+      "Precision@3": 0.9667,
+      "Precision@5": 0.9567,
+      "nDCG@1": 0.9667,
+      "nDCG@3": 0.9701,
+      "nDCG@5": 0.9865
+    }
+  }
+}

@@ -1,0 +1,1128 @@
+[
+  {
+    "id": "Q01",
+    "query": "What is an intelligent agent in artificial intelligence?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 132,
+    "top_matched_chunk": {
+      "chunk_id": "2d913e5e-2736-4512-af52-d9f8fc385e45",
+      "document_id": "81e482c0-4006-4d0b-b21f-85331f2e236c",
+      "document_title": "Module1-1",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "1 Intelligent Agents Fundamentals of Artificial Intelligence Slides are mostly adapted from AIMA and Svetlana Lazebnik (UIUC)  2 Outline \u2022 Agents and "
+    }
+  },
+  {
+    "id": "Q02",
+    "query": "Explain the PEAS description of an automated taxi driver agent.",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 17,
+    "top_matched_chunk": {
+      "chunk_id": "c5acd51a-263e-40ed-a298-9d66e406c2b2",
+      "document_id": "0b02bfb2-fda8-4e03-81c4-946c26c75025",
+      "document_title": "Module1-3",
+      "subject_code": "CST401",
+      "fraction": 0.67,
+      "content_snippet": "state are simply missing from the sensor data \u2014for example, a vacuum agent with only a local dirt sensor cannot tell whether there is dirt in other sq"
+    }
+  },
+  {
+    "id": "Q03",
+    "query": "What is the Vacuum World problem in AI?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 431,
+    "top_matched_chunk": {
+      "chunk_id": "4ad8d477-bc6a-4daa-9ffd-e15d83367753",
+      "document_id": "4e229c1d-5844-439d-ad8c-6237af802084",
+      "document_title": "Module1-7",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "Example: Vacuum Cleaner Agent Percepts: Current location Dirt status Problem: Cannot see entire room at once Solution: Store visited locations in inte"
+    }
+  },
+  {
+    "id": "Q04",
+    "query": "What is the 8-Queens problem formulation?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 45,
+    "top_matched_chunk": {
+      "chunk_id": "a34db471-270d-4c43-9aca-6f3d5dba0f5a",
+      "document_id": "290b7b5d-1427-45fc-ad79-6959b0581f96",
+      "document_title": "Module2-2",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "In this formulation, we have 64 \u00b7 63 \u00b7\u00b7\u00b7 57 \u2248 1.8 \u00d7 1014 possible sequences to investigate. A better formulation would prohibit placing a queen in any"
+    }
+  },
+  {
+    "id": "Q05",
+    "query": "Explain uninformed search strategies: Breadth-First Search and Depth-First Search.",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 93,
+    "top_matched_chunk": {
+      "chunk_id": "fc96f19e-bd42-4541-bb0b-f4ac7f18563c",
+      "document_id": "c81e3591-5649-431d-805a-053f955e43f0",
+      "document_title": "Module2-4",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "Uninformed Search Strategies Uninformed Search Strategies: Uninformed search (blind search) explores the state space without any additional informatio"
+    }
+  },
+  {
+    "id": "Q06",
+    "query": "What is heuristic function and what makes a heuristic admissible in A* search?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 86,
+    "top_matched_chunk": {
+      "chunk_id": "7927e863-3845-4602-9bd7-ed69116fd392",
+      "document_id": "c81e3591-5649-431d-805a-053f955e43f0",
+      "document_title": "Module2-4",
+      "subject_code": "CST401",
+      "fraction": 0.7,
+      "content_snippet": "Greedy Best-First Search Greedy Best-First Search Greedy Best-First Search expands the node closest to the goal. Uses only the heuristic function: f ("
+    }
+  },
+  {
+    "id": "Q07",
+    "query": "Explain the A* search algorithm and its optimality.",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 182,
+    "top_matched_chunk": {
+      "chunk_id": "e33d1feb-beeb-448c-9332-98dabecaf00d",
+      "document_id": "290b7b5d-1427-45fc-ad79-6959b0581f96",
+      "document_title": "Module2-2",
+      "subject_code": "CST401",
+      "fraction": 0.67,
+      "content_snippet": "Searching for solution A solution is an action sequence, so search algorithms work by considering various possible action sequences. The possible acti"
+    }
+  },
+  {
+    "id": "Q08",
+    "query": "What is the Minimax algorithm in game playing?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 56,
+    "top_matched_chunk": {
+      "chunk_id": "a2205acf-4dff-4695-9d45-de69b5f393e6",
+      "document_id": "6ed7c577-349b-4dc3-a1e4-66bfc74f20bb",
+      "document_title": "Module3-1",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "Mini-Max Algorithm in Artificial Intelligence o Mini-max algorithm is a recursive or backtracking algorithm which is used in decision-making and game "
+    }
+  },
+  {
+    "id": "Q09",
+    "query": "Explain Alpha-Beta pruning with an example.",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 21,
+    "top_matched_chunk": {
+      "chunk_id": "132d13e1-f384-427e-a2ff-b7db747b4823",
+      "document_id": "6ed7c577-349b-4dc3-a1e4-66bfc74f20bb",
+      "document_title": "Module3-1",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "16. minEva= +infinity 17. for each child of node do 18. eva= minimax(child, depth-1, alpha, beta, true) 19. minEva= min(minEva, eva) 20. beta= min(bet"
+    }
+  },
+  {
+    "id": "Q10",
+    "query": "What is Propositional Logic in knowledge representation?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 126,
+    "top_matched_chunk": {
+      "chunk_id": "d9c5c849-ca49-4d11-a633-23afc90c9d04",
+      "document_id": "4e229c1d-5844-439d-ad8c-6237af802084",
+      "document_title": "Module1-7",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "How does a physical brain create real thoughts and feelings? Where does our knowledge come from, and how do we use it? Rijin IK (VJEC) CST401 M1 June "
+    }
+  },
+  {
+    "id": "Q11",
+    "query": "Explain the Resolution refutation algorithm in propositional logic.",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 17,
+    "top_matched_chunk": {
+      "chunk_id": "6b2a86ed-fb19-4844-b9a6-1375bcefa16c",
+      "document_id": "f32e5b65-7d49-4aca-a211-3f664d00b4ca",
+      "document_title": "Module4-2",
+      "subject_code": "CST401",
+      "fraction": 0.8,
+      "content_snippet": "Neethu Mathew , CSE Dept. VJEC  Neethu Mathew , CSE Dept. VJEC  Neethu Mathew , CSE Dept. VJEC PEAS description:  Neethu Mathew , CSE Dept. VJEC  Neet"
+    }
+  },
+  {
+    "id": "Q12",
+    "query": "What is Forward Chaining and Backward Chaining in inference engines?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 33,
+    "top_matched_chunk": {
+      "chunk_id": "1efd4082-474d-4190-ad22-600092da51f2",
+      "document_id": "c934bd0a-3a13-41da-a28d-8a3c44e686ea",
+      "document_title": "Module4-1",
+      "subject_code": "CST401",
+      "fraction": 0.83,
+      "content_snippet": "this, we will perform the substitution. 18.4M 243 SQL CREATE TABLE P(x, y)......... (i) P(a, f(z))......... (ii) o Substitute x with a, and y with f(z"
+    }
+  },
+  {
+    "id": "Q13",
+    "query": "Explain the concept of First Order Predicate Logic (FOL).",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 65,
+    "top_matched_chunk": {
+      "chunk_id": "2269685d-2f0d-43c4-a26a-b81ffecaa823",
+      "document_id": "c934bd0a-3a13-41da-a28d-8a3c44e686ea",
+      "document_title": "Module4-1",
+      "subject_code": "CST401",
+      "fraction": 0.83,
+      "content_snippet": "To represent the above statements, PL logic is not sufficient, so we required some more powerful logic, such as first-order logic. First-Order logic: "
+    }
+  },
+  {
+    "id": "Q14",
+    "query": "What is Unification algorithm in First Order Logic?",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 71,
+    "top_matched_chunk": {
+      "chunk_id": "175d9474-970f-4dac-89ad-ab0dbd6230d5",
+      "document_id": "73f11c83-d2e1-4724-917e-3601f151c2ad",
+      "document_title": "Module4-3",
+      "subject_code": "CST401",
+      "fraction": 1.0,
+      "content_snippet": "The Concept of Lifted Inference What is Lifting? Lifting is an algorithmic method used to perform logical deductions directly on First-Order sentences"
+    }
+  },
+  {
+    "id": "Q15",
+    "query": "Explain Hill Climbing search and local maxima problem.",
+    "is_relevant": true,
+    "expected_subject": "CST401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 9,
+    "top_matched_chunk": {
+      "chunk_id": "f7b02ec0-af27-4918-9a47-fb80a4e1f0fc",
+      "document_id": "c81e3591-5649-431d-805a-053f955e43f0",
+      "document_title": "Module2-4",
+      "subject_code": "CST401",
+      "fraction": 0.5,
+      "content_snippet": "Informed Search Strategies Features of Informed Search Uses domain-specific knowledge. More efficient than uninformed search. Expands fewer nodes. Sol"
+    }
+  },
+  {
+    "id": "Q16",
+    "query": "What is Environmental Impact Assessment (EIA) and its primary objectives?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 147,
+    "top_matched_chunk": {
+      "chunk_id": "86f513d4-e4f3-4138-81ad-84ed9c70ca1a",
+      "document_id": "0dcd9e96-2282-466b-b8ab-6f51e6df7326",
+      "document_title": "Module2-2",
+      "subject_code": "CET415",
+      "fraction": 0.83,
+      "content_snippet": "1.2 Objectives of the EIA Study The objective of the study is to prepare Environmen tal Impact Assessment Report based on the guidelines of the Minist"
+    }
+  },
+  {
+    "id": "Q17",
+    "query": "What are the major steps involved in the EIA process?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 11,
+    "top_matched_chunk": {
+      "chunk_id": "a2ff1098-4274-4547-9923-9eb49ba1ca1d",
+      "document_id": "e85028b6-2a34-4a57-8238-7cb39f1d9425",
+      "document_title": "Module1-1",
+      "subject_code": "CET415",
+      "fraction": 0.6,
+      "content_snippet": "\u201cEnvironmental impact assessment (EIA) is defined as a process of identifying, predicting, evaluating, and mitigating the physical, chemical, biologic"
+    }
+  },
+  {
+    "id": "Q18",
+    "query": "Explain the Scoping process in Environmental Impact Assessment.",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 118,
+    "top_matched_chunk": {
+      "chunk_id": "2fce2d40-d939-4b3d-8f81-0b78d4a15682",
+      "document_id": "a6f5eaf9-d77d-4223-b9b0-003080723b90",
+      "document_title": "Module5-1",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "EIA PROCESS \u2022 This stage in EIA recommends the action to reduce and avoid the potential adverse environmental consequence of development activities St"
+    }
+  },
+  {
+    "id": "Q19",
+    "query": "Explain the Baseline Data collection in environmental impact studies.",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 31,
+    "top_matched_chunk": {
+      "chunk_id": "2066a3a3-bb63-4fd5-ba25-55187102659a",
+      "document_id": "0dcd9e96-2282-466b-b8ab-6f51e6df7326",
+      "document_title": "Module2-2",
+      "subject_code": "CET415",
+      "fraction": 0.83,
+      "content_snippet": "1. Environmental Impact Assessment  1.1 Scope of EIA Study The scope of the EIA Study is broadly as follows: \u2022 Prepare Environment Impact Assessment R"
+    }
+  },
+  {
+    "id": "Q20",
+    "query": "What is the Ad-hoc method of EIA impact identification?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 50,
+    "top_matched_chunk": {
+      "chunk_id": "213b57d3-1e6e-4929-b21d-7c576786c6ab",
+      "document_id": "fd7684e0-4683-40f6-9d3a-72b3382e39f2",
+      "document_title": "Module1-1 to 4",
+      "subject_code": "CET415",
+      "fraction": 0.8,
+      "content_snippet": "different groups 3. It is blatantly inefficient as it requires a considerable effort to identify and assemble a panel for each assessment.  2. Checkli"
+    }
+  },
+  {
+    "id": "Q21",
+    "query": "Explain the Matrix method of EIA and the Leopold Matrix.",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 23,
+    "top_matched_chunk": {
+      "chunk_id": "7a62515b-bb11-446c-847f-dad6be3d1da4",
+      "document_id": "1cf86c2d-c264-4d1d-980c-04b997ac0135",
+      "document_title": "NOVEMBER 2024",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "14 15 16 17 18 19 20 1000CET415122201 a Explain the significance of public participation in EIA What is strategic EIA and its advantages? Module III W"
+    }
+  },
+  {
+    "id": "Q22",
+    "query": "What is the Network method in Environmental Impact Assessment?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 109,
+    "top_matched_chunk": {
+      "chunk_id": "c0afdfd3-2da1-4700-93db-59b5791e4ecb",
+      "document_id": "c28e6f85-e096-49a7-bc8f-a0e12d28e5dc",
+      "document_title": "Module2-1",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "COMPREHENSIVE ENVIRONMENTAL IMPACT ASSESSMENT Comprehensive Environmental Impact Assessment is basically a study which includes collection of data for"
+    }
+  },
+  {
+    "id": "Q23",
+    "query": "Explain the Overlay method using GIS in environmental assessment.",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 42,
+    "top_matched_chunk": {
+      "chunk_id": "81fbc3f9-dfe6-44a2-a5dd-9210bea0d85b",
+      "document_id": "fd7684e0-4683-40f6-9d3a-72b3382e39f2",
+      "document_title": "Module1-1 to 4",
+      "subject_code": "CET415",
+      "fraction": 0.83,
+      "content_snippet": "5. Overlays \u2022This method depends on a set of maps of a project area's environmental characteristics covering physical, social, ecological and aestheti"
+    }
+  },
+  {
+    "id": "Q24",
+    "query": "What is Public Hearing in the EIA process and its significance?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 37,
+    "top_matched_chunk": {
+      "chunk_id": "f5c014c2-8449-4f8d-aa41-5db1513ad3c2",
+      "document_id": "b4f12972-d61f-4da4-ba84-8cc957fcce49",
+      "document_title": "Module1-2",
+      "subject_code": "CET415",
+      "fraction": 0.8,
+      "content_snippet": "Component 2: Responses from other concerned persons \u25a0 Invite responses from such concerned persons by placing on their website the Summary EIA report "
+    }
+  },
+  {
+    "id": "Q25",
+    "query": "What is an Environmental Management Plan (EMP)?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 176,
+    "top_matched_chunk": {
+      "chunk_id": "28a8db58-c9d8-4a9c-b4b6-28e4834e8f2b",
+      "document_id": "0dcd9e96-2282-466b-b8ab-6f51e6df7326",
+      "document_title": "Module2-2",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "\u2022 Technical aspects of monitoring the effectiveness of mitigation measures (incl. Measurement methodologies, frequency, location, data analysis, repor"
+    }
+  },
+  {
+    "id": "Q26",
+    "query": "Explain the difference between Rapid EIA and Comprehensive EIA.",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 28,
+    "top_matched_chunk": {
+      "chunk_id": "84bca2ec-e3fd-4f70-a7d9-e8d492aa813d",
+      "document_id": "0dcd9e96-2282-466b-b8ab-6f51e6df7326",
+      "document_title": "Module2-2",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "conclusions. Therefore in India, project -level EIA studies take place on an large -scale and are being considered. However, in the re -engineered Not"
+    }
+  },
+  {
+    "id": "Q27",
+    "query": "What are the mitigation measures in Environmental Impact Assessment?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 117,
+    "top_matched_chunk": {
+      "chunk_id": "0dd6eb81-d70a-4689-8c92-684846d58dc8",
+      "document_id": "0dcd9e96-2282-466b-b8ab-6f51e6df7326",
+      "document_title": "Module2-2",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "technological failure 3 Description of the Environment \u2022 Study area, period, components & methodology \u2022 Establishment of baseline for valued environme"
+    }
+  },
+  {
+    "id": "Q28",
+    "query": "Explain Air Quality Impact Assessment methodology.",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 65,
+    "top_matched_chunk": {
+      "chunk_id": "fafedff8-67fc-47e9-a6d0-6c4cf90eac7e",
+      "document_id": "0dcd9e96-2282-466b-b8ab-6f51e6df7326",
+      "document_title": "Module2-2",
+      "subject_code": "CET415",
+      "fraction": 0.8,
+      "content_snippet": "Page 2 of 5  components along with the parameters of human inter est, prediction and evaluation of significant environmental impacts, formulation of d"
+    }
+  },
+  {
+    "id": "Q29",
+    "query": "What is Environmental Clearance procedure according to EIA notification?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 74,
+    "top_matched_chunk": {
+      "chunk_id": "e87873a0-3fe0-4414-a6a5-962b158efe1e",
+      "document_id": "4b7d8e19-38e5-443e-92a9-dc72cc2ba175",
+      "document_title": "APRIL 2025",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "nearby river? 7 Discuss the goal and purpose of environmental management plan. (3) 8 Explain the benefits of ISO 14001 standards. (3) 9 ldentiS the im"
+    }
+  },
+  {
+    "id": "Q30",
+    "query": "What is Terms of Reference (TOR) in Environmental Impact Assessment?",
+    "is_relevant": true,
+    "expected_subject": "CET415",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 173,
+    "top_matched_chunk": {
+      "chunk_id": "5eca6466-812d-411e-9f5d-82c08049c941",
+      "document_id": "b4f12972-d61f-4da4-ba84-8cc957fcce49",
+      "document_title": "Module1-2",
+      "subject_code": "CET415",
+      "fraction": 1.0,
+      "content_snippet": "Stage 2: Scoping \u25a0 Who does the scoping? \u25a0 Expert Appraisal Committee (EAC) in the case of Category \u2018A\u2019 projects or activities \u25a0 State level Expert Ap"
+    }
+  },
+  {
+    "id": "Q31",
+    "query": "What is the difference between client-side scripting and server-side scripting?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 9,
+    "top_matched_chunk": {
+      "chunk_id": "b013a563-4d1b-4f5a-9f66-9851c9eacaa5",
+      "document_id": "b588dbed-5232-44b8-bc5b-caca5cf08d95",
+      "document_title": "Module3-3",
+      "subject_code": "CST463",
+      "fraction": 0.83,
+      "content_snippet": "Page 9 Prof.Smitha Jacob, Department of Computer Science and Engineering, SJCET Palai Client-Side Scripting versus Server-Side Scripting \u25ba Client-side"
+    }
+  },
+  {
+    "id": "Q32",
+    "query": "Explain the CSS Box Model with content, padding, border, and margin.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 14,
+    "top_matched_chunk": {
+      "chunk_id": "2ee15223-6863-4947-afc9-bd111cc03c3d",
+      "document_id": "e29b5997-b346-4b11-9f63-4b68fa37bccc",
+      "document_title": "Module2-3",
+      "subject_code": "CST463",
+      "fraction": 1.0,
+      "content_snippet": "Slide 24: Title: Box Model and Text Flow Content: All block-level HTML5 elements have a virtual box drawn around them, based on what is known as the b"
+    }
+  },
+  {
+    "id": "Q33",
+    "query": "What are the differences between inline, embedded, and external CSS?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 14,
+    "top_matched_chunk": {
+      "chunk_id": "891a39a5-afa0-42f5-a5aa-62ba7207b7fd",
+      "document_id": "e29b5997-b346-4b11-9f63-4b68fa37bccc",
+      "document_title": "Module2-3",
+      "subject_code": "CST463",
+      "fraction": 0.67,
+      "content_snippet": "Slide 1: Title: MODULE 2 Content: CST463 WEB PROGRAMMING  Slide 2: Title: INDEX Content: Introduction to Style sheets : Introduction to CSS-Basic synt"
+    }
+  },
+  {
+    "id": "Q34",
+    "query": "Explain CSS Selectors: class, id, attribute, and pseudo-class selectors.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 14,
+    "top_matched_chunk": {
+      "chunk_id": "ea8f157c-786e-41d3-93b9-33ade831ecef",
+      "document_id": "e1bb874f-ea9c-4fa7-92aa-4965cc4508bb",
+      "document_title": "Module2-1",
+      "subject_code": "CST463",
+      "fraction": 0.86,
+      "content_snippet": "The selector points to the HTML element you want to style. The declaration block contains one or more declarations separated by semicolons. Each decla"
+    }
+  },
+  {
+    "id": "Q35",
+    "query": "What is the WebSocket protocol and how does it differ from HTTP?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 86,
+    "top_matched_chunk": {
+      "chunk_id": "06e5f7d8-17c6-49ad-a39e-52f54ae74094",
+      "document_id": "75e36b96-50a0-4d48-aca1-08d6e2c118a0",
+      "document_title": "Module1-3",
+      "subject_code": "CST463",
+      "fraction": 0.67,
+      "content_snippet": "Slide 15: Title: Web Basics Content: All the communications between a Web client and a Web server use the standard Web protocol, Hypertext Transfer Pr"
+    }
+  },
+  {
+    "id": "Q36",
+    "query": "Explain Document Object Model (DOM) and DOM tree navigation in JavaScript.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 23,
+    "top_matched_chunk": {
+      "chunk_id": "38ce895b-dfb6-4dd4-a2d9-7b7a5e666a01",
+      "document_id": "dd0c4eb5-3b31-42eb-aed0-94118839b518",
+      "document_title": "Module2-2",
+      "subject_code": "CST463",
+      "fraction": 0.88,
+      "content_snippet": "Slide 93: Title: JS Content: DOM Hierarchy & the HTML DOM Standard When a page loads, the browser builds a Document Object Model of that page as a tre"
+    }
+  },
+  {
+    "id": "Q37",
+    "query": "What is event bubbling and event capturing in JavaScript?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 7,
+    "top_matched_chunk": {
+      "chunk_id": "ce5ef9f1-0ac8-4b5e-8ff9-699fee2320f1",
+      "document_id": "dd0c4eb5-3b31-42eb-aed0-94118839b518",
+      "document_title": "Module2-2",
+      "subject_code": "CST463",
+      "fraction": 0.6,
+      "content_snippet": "Slide 56: Title: Control Flow \u2014 Decision Making Content: JavaScript provides four conditional statement types to make decisions: if if (x > 0) { // ru"
+    }
+  },
+  {
+    "id": "Q38",
+    "query": "Explain HTML5 semantic tags and their advantages.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 2,
+    "top_matched_chunk": {
+      "chunk_id": "2817315e-9249-4f76-85df-f1eaf4703e71",
+      "document_id": "f47dac0f-fa7b-4deb-b2ae-4b647d4ec34e",
+      "document_title": "Module1-2",
+      "subject_code": "CST463",
+      "fraction": 0.8,
+      "content_snippet": "Slide 39: Title: HTML5 Semantic Page-Structure Elements Content: HTML5 replaces generic <div id='header'> with meaningful tags that describe their con"
+    }
+  },
+  {
+    "id": "Q39",
+    "query": "What are JavaScript Promises and async/await syntax?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "UNCERTAIN_NO_EXACT_CHUNK_MATCH",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q40",
+    "query": "Explain Cookies vs LocalStorage vs SessionStorage in web applications.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 1,
+    "top_matched_chunk": {
+      "chunk_id": "2a53f012-9ccb-41a3-9c73-b13d4281917e",
+      "document_id": "f5805f6b-246a-4190-a8ad-fb56038d3b6f",
+      "document_title": "Module4-2",
+      "subject_code": "CST463",
+      "fraction": 0.57,
+      "content_snippet": "Cookies vs. Sessions (preview) Cookies: stored on the client, limited count/size. Sessions: stored on the server, keyed by a session ID cookie. Extra "
+    }
+  },
+  {
+    "id": "Q41",
+    "query": "What is AJAX and how is XMLHttpRequest used?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "UNCERTAIN_NO_EXACT_CHUNK_MATCH",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q42",
+    "query": "Explain Cross-Origin Resource Sharing (CORS) mechanism.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "UNCERTAIN_NO_EXACT_CHUNK_MATCH",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q43",
+    "query": "What is CSS Flexbox layout model and main alignment properties?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 3,
+    "top_matched_chunk": {
+      "chunk_id": "891a39a5-afa0-42f5-a5aa-62ba7207b7fd",
+      "document_id": "e29b5997-b346-4b11-9f63-4b68fa37bccc",
+      "document_title": "Module2-3",
+      "subject_code": "CST463",
+      "fraction": 0.57,
+      "content_snippet": "Slide 1: Title: MODULE 2 Content: CST463 WEB PROGRAMMING  Slide 2: Title: INDEX Content: Introduction to Style sheets : Introduction to CSS-Basic synt"
+    }
+  },
+  {
+    "id": "Q44",
+    "query": "Explain RESTful API architecture principles for web services.",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "UNCERTAIN_NO_EXACT_CHUNK_MATCH",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q45",
+    "query": "What is the HTML5 Canvas element and its drawing context?",
+    "is_relevant": true,
+    "expected_subject": "CST463",
+    "status": "UNCERTAIN_NO_EXACT_CHUNK_MATCH",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q46",
+    "query": "What are the Four's of Safety in industrial safety engineering?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 189,
+    "top_matched_chunk": {
+      "chunk_id": "ce591001-e5ef-40ff-b681-5f6a62139e1a",
+      "document_id": "b2329d30-a98f-4bb6-b5c7-d20ee43eae04",
+      "document_title": "Safety Introduction",
+      "subject_code": "MCN401",
+      "fraction": 0.83,
+      "content_snippet": "MCN 401 Industrial Safety Engineering Module 1 Safety Introduction  Module I (Safety introduction-5 hrs)  Industrial Safety \u2751Itisprimarilyamanagementa"
+    }
+  },
+  {
+    "id": "Q47",
+    "query": "Explain Heinrich's Domino Theory of accident causation.",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 19,
+    "top_matched_chunk": {
+      "chunk_id": "e0a7b547-73d4-4622-9379-95b6c5c6e2a3",
+      "document_id": "83457641-4587-41f4-8851-f5289f9c9d95",
+      "document_title": "module1pptx",
+      "subject_code": "MCN401",
+      "fraction": 1.0,
+      "content_snippet": "Slide 18: Title: Theories of accident causation Content: Accident causation theory is the art and science that seeks to understand the deeper roots of"
+    }
+  },
+  {
+    "id": "Q48",
+    "query": "What is the difference between an Unsafe Act and an Unsafe Condition?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 20,
+    "top_matched_chunk": {
+      "chunk_id": "949b8389-ca03-40f0-9d73-2eacc123fbd2",
+      "document_id": "83457641-4587-41f4-8851-f5289f9c9d95",
+      "document_title": "module1pptx",
+      "subject_code": "MCN401",
+      "fraction": 0.67,
+      "content_snippet": "Slide 19: Title: Heinrich's Domino Theory Content: According to Heinrich, an \"accident\" is one factor in a sequence that may lead to an injury. The fa"
+    }
+  },
+  {
+    "id": "Q49",
+    "query": "Explain the Epidemiological Theory of accident causation.",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 16,
+    "top_matched_chunk": {
+      "chunk_id": "e0a7b547-73d4-4622-9379-95b6c5c6e2a3",
+      "document_id": "83457641-4587-41f4-8851-f5289f9c9d95",
+      "document_title": "module1pptx",
+      "subject_code": "MCN401",
+      "fraction": 1.0,
+      "content_snippet": "Slide 18: Title: Theories of accident causation Content: Accident causation theory is the art and science that seeks to understand the deeper roots of"
+    }
+  },
+  {
+    "id": "Q50",
+    "query": "What are machine safeguarding principles and types of machine guards?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 24,
+    "top_matched_chunk": {
+      "chunk_id": "6bb6953c-a235-4249-9aed-7ffa39c8b4a6",
+      "document_id": "c6a5dca9-d500-4ae1-8335-476a05b1e5c2",
+      "document_title": "Module4-one",
+      "subject_code": "MCN401",
+      "fraction": 0.83,
+      "content_snippet": "Slide 52: Title: Methods of Safeguarding Content: There are five (5) general types of machine safeguards that can be used to protect workers and perso"
+    }
+  },
+  {
+    "id": "Q51",
+    "query": "Explain Job Safety Analysis (JSA) procedure in industries.",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 8,
+    "top_matched_chunk": {
+      "chunk_id": "5ebadcba-2909-4f40-91a8-3d643882989f",
+      "document_id": "b2329d30-a98f-4bb6-b5c7-d20ee43eae04",
+      "document_title": "Safety Introduction",
+      "subject_code": "MCN401",
+      "fraction": 0.67,
+      "content_snippet": "3. 4.Reviewandactiononaccidentinvestigationreportssubmittedbysupervisors 5.Periodicalcheckofallauthorizedsafetyprocedureandtheirproperfunctioning 6.Ap"
+    }
+  },
+  {
+    "id": "Q52",
+    "query": "What is Hazard Identification and Risk Assessment (HIRA)?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 9,
+    "top_matched_chunk": {
+      "chunk_id": "6ccc223d-208f-4369-ab56-0d314c8915e3",
+      "document_id": "0d4c125c-556b-4d84-a3aa-cf04a65a3726",
+      "document_title": "Module3-one",
+      "subject_code": "MCN401",
+      "fraction": 0.6,
+      "content_snippet": "\u2022 Carry out a risk assessment of the space: Determining what hazards are present and the threat severity they pose is essential to the safety of worke"
+    }
+  },
+  {
+    "id": "Q53",
+    "query": "Explain Personal Protective Equipment (PPE) categories and usage.",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 28,
+    "top_matched_chunk": {
+      "chunk_id": "0039a523-57e1-4c83-8602-e05e982a6524",
+      "document_id": "5ac438fc-4e9a-4403-bcd5-f161a495abc5",
+      "document_title": "module2-two",
+      "subject_code": "MCN401",
+      "fraction": 0.83,
+      "content_snippet": "Personal protective equipment (PPE) is protective clothing, helmets, goggles, or other garments or equipment designed to protect the wearer's body fro"
+    }
+  },
+  {
+    "id": "Q54",
+    "query": "What is the procedure for industrial accident investigation?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 19,
+    "top_matched_chunk": {
+      "chunk_id": "5ebadcba-2909-4f40-91a8-3d643882989f",
+      "document_id": "b2329d30-a98f-4bb6-b5c7-d20ee43eae04",
+      "document_title": "Safety Introduction",
+      "subject_code": "MCN401",
+      "fraction": 0.8,
+      "content_snippet": "3. 4.Reviewandactiononaccidentinvestigationreportssubmittedbysupervisors 5.Periodicalcheckofallauthorizedsafetyprocedureandtheirproperfunctioning 6.Ap"
+    }
+  },
+  {
+    "id": "Q55",
+    "query": "Explain OSHA standards and statutory safety regulations.",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 1,
+    "top_matched_chunk": {
+      "chunk_id": "3691f74e-3c3a-4c72-97c4-c0b9d61d98e0",
+      "document_id": "5ac438fc-4e9a-4403-bcd5-f161a495abc5",
+      "document_title": "module2-two",
+      "subject_code": "MCN401",
+      "fraction": 0.8,
+      "content_snippet": "\u2022 The existing Occupational Safety and Health Administration (OSHA) personal protective equipment (PPE) standards are found in 29 Code of Federal Regu"
+    }
+  },
+  {
+    "id": "Q56",
+    "query": "What are fire prevention, classes of fire, and fire protection equipment?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 28,
+    "top_matched_chunk": {
+      "chunk_id": "cca4c6b9-890c-499a-9af2-fada79ad6678",
+      "document_id": "5ac438fc-4e9a-4403-bcd5-f161a495abc5",
+      "document_title": "module2-two",
+      "subject_code": "MCN401",
+      "fraction": 0.86,
+      "content_snippet": "- Wet floors and slippery walkways  - Messy floors  - Equipment left out in the way - Improper lifting techniques Best practices for h andling chemica"
+    }
+  },
+  {
+    "id": "Q57",
+    "query": "Explain electrical safety hazards and preventive measures in factories.",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 11,
+    "top_matched_chunk": {
+      "chunk_id": "790967c2-3f38-4554-b2ee-f1d75d2de9b8",
+      "document_id": "83457641-4587-41f4-8851-f5289f9c9d95",
+      "document_title": "module1pptx",
+      "subject_code": "MCN401",
+      "fraction": 0.5,
+      "content_snippet": "Slide 33: Title: A safety committee serves a variety of functions, including: Content: Developing written safety programs Promoting safe work practice"
+    }
+  },
+  {
+    "id": "Q58",
+    "query": "What is ergonomics in industrial safety and workplace design?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 9,
+    "top_matched_chunk": {
+      "chunk_id": "5ff832e8-e441-4ce8-b2f9-9a19b3b49e39",
+      "document_id": "0d4c125c-556b-4d84-a3aa-cf04a65a3726",
+      "document_title": "Module3-one",
+      "subject_code": "MCN401",
+      "fraction": 0.8,
+      "content_snippet": "\u2022 https://www.youtube.com/watch?v=o- ylvugYc0w  RELEVANCE OF ERGONOMICS IN CONSTRUCTION SAFETY \u2022 Ergonomics is a science that focuses on designing spa"
+    }
+  },
+  {
+    "id": "Q59",
+    "query": "Explain the elements of an Occupational Health and Safety Management System (OHSMS).",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 2,
+    "top_matched_chunk": {
+      "chunk_id": "dbeb4fa4-bdc5-4754-85bc-88e86503f01c",
+      "document_id": "b2329d30-a98f-4bb6-b5c7-d20ee43eae04",
+      "document_title": "Safety Introduction",
+      "subject_code": "MCN401",
+      "fraction": 0.57,
+      "content_snippet": "Role of management, supervisors, workmen, unions, government and voluntary agencies in safety1. Role of management \u2751Design, safe and healthy systems o"
+    }
+  },
+  {
+    "id": "Q60",
+    "query": "What is a Safety Audit and what are its objectives in a factory?",
+    "is_relevant": true,
+    "expected_subject": "MCN401",
+    "status": "CONTENT_SUPPORTED",
+    "matched_chunks_count": 196,
+    "top_matched_chunk": {
+      "chunk_id": "8a6d30c8-0898-49c9-830d-911bb1148f35",
+      "document_id": "b2329d30-a98f-4bb6-b5c7-d20ee43eae04",
+      "document_title": "Safety Introduction",
+      "subject_code": "MCN401",
+      "fraction": 0.83,
+      "content_snippet": "ofworkerswhoareneonjob,pre-employmentmedicalexamination,Adequatemedical facilities.  Objectives of safety organization \u2022To prevent accidents in future"
+    }
+  },
+  {
+    "id": "Q61",
+    "query": "Explain the two-phase commit protocol in distributed database transactions.",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q62",
+    "query": "What is quantum chromodynamics and gluon interaction in particle physics?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q63",
+    "query": "How does the Carnot cycle calculate thermal efficiency in internal combustion engines?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q64",
+    "query": "Explain Byzantine fault tolerance and practical PBFT consensus algorithm.",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q65",
+    "query": "What was the feudal land tenure system in medieval Western Europe?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q66",
+    "query": "Explain the light-independent Calvin cycle reactions in photosynthesis.",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q67",
+    "query": "How does Keynesian economic theory explain aggregate demand during recessions?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q68",
+    "query": "What is the structure and replication mechanism of retroviruses like HIV?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q69",
+    "query": "Explain the sliding filament theory of skeletal muscle contraction.",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q70",
+    "query": "What were the diplomatic causes leading to the outbreak of the Peloponnesian War?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q71",
+    "query": "How do plate tectonics cause deep-focus subduction zone earthquakes?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q72",
+    "query": "Explain the manufacture of Portland cement by the dry process in chemical engineering.",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q73",
+    "query": "What is the Black-Scholes option pricing partial differential equation in finance?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q74",
+    "query": "Explain compiler instruction scheduling and loop unrolling for VLIW processors.",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q75",
+    "query": "What is supersonic flow and normal shock wave formation in compressible aerodynamics?",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q76",
+    "query": "hello",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "POTENTIAL_LEAKAGE_OR_DISTRACTOR_FOUND",
+    "matched_chunks_count": 34,
+    "top_matched_chunk": {
+      "chunk_id": "ea2aa9a5-19d0-4762-9bcc-d5c2656f62e4",
+      "document_id": "b588dbed-5232-44b8-bc5b-caca5cf08d95",
+      "document_title": "Module3-3",
+      "subject_code": "CST463",
+      "fraction": 1.0,
+      "content_snippet": "Page 98 Prof.Smitha Jacob, Department of Computer Science and Engineering, SJCET Palai Changing the value of a property from within a method \u25ba when th"
+    }
+  },
+  {
+    "id": "Q77",
+    "query": "how are you today",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "POTENTIAL_LEAKAGE_OR_DISTRACTOR_FOUND",
+    "matched_chunks_count": 2,
+    "top_matched_chunk": {
+      "chunk_id": "a68eeb1a-630f-490b-bff6-6d8430657e7b",
+      "document_id": "83457641-4587-41f4-8851-f5289f9c9d95",
+      "document_title": "module1pptx",
+      "subject_code": "MCN401",
+      "fraction": 1.0,
+      "content_snippet": "Slide 29: Title: Role of unions in safety Content: Your workers deserve safe and fair working conditions. But before labour unions, they didn\u2019t have m"
+    }
+  },
+  {
+    "id": "Q78",
+    "query": "tell me a funny joke about engineering",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q79",
+    "query": "who is the current prime minister of Australia",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "CONFIRMED_TRUE_NEGATIVE",
+    "matched_chunks_count": 0,
+    "top_matched_chunk": null
+  },
+  {
+    "id": "Q80",
+    "query": "write me a poem about the sunrise",
+    "is_relevant": false,
+    "expected_subject": null,
+    "status": "POTENTIAL_LEAKAGE_OR_DISTRACTOR_FOUND",
+    "matched_chunks_count": 4,
+    "top_matched_chunk": {
+      "chunk_id": "a9202667-1178-4999-983e-2235bfce2dfc",
+      "document_id": "c934bd0a-3a13-41da-a28d-8a3c44e686ea",
+      "document_title": "Module4-1",
+      "subject_code": "CST401",
+      "fraction": 0.67,
+      "content_snippet": "Inference in First-Order Logic Inference in First-Order Logic is used to deduce new facts or sentences from existing sentences. Before understanding t"
+    }
+  }
+]

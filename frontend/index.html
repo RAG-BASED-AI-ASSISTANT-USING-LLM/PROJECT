@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" style="background-color: #090b10; color: #f5f6f8;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050608" />
+    <meta name="description" content="KTU AI — syllabus-grounded learning assistant for KTU students." />
+    <title>KTU AI</title>
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('ktu-theme');
+          var t = saved === 'light' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = t;
+          if (t === 'light') {
+            document.documentElement.style.backgroundColor = '#f4f6fb';
+            document.documentElement.style.color = '#0e1526';
+          } else {
+            document.documentElement.style.backgroundColor = '#090b10';
+            document.documentElement.style.color = '#f5f6f8';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      :root[data-theme="light"] {
+        color-scheme: light;
+      }
+      html, body, #root {
+        background-color: #090b10;
+        color: #f5f6f8;
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+      }
+      html[data-theme="light"],
+      html[data-theme="light"] body,
+      html[data-theme="light"] #root {
+        background-color: #f4f6fb;
+        color: #0e1526;
+      }
+    </style>
+  </head>
+  <body style="background-color: #090b10; color: #f5f6f8;">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,650 @@
+{
+  "description": "PADAM Retrieval Evaluation Benchmark Dataset - KTU S7 B.Tech Curriculum",
+  "version": "1.0",
+  "total_queries": 80,
+  "positive_queries_count": 60,
+  "negative_queries_count": 20,
+  "subjects_covered": ["CST401", "CET415", "CST463", "MCN401"],
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "What is an intelligent agent in artificial intelligence?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Intelligent Agents",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q02",
+      "query": "Explain the PEAS description of an automated taxi driver agent.",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "PEAS Agent Environment",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q03",
+      "query": "What is the Vacuum World problem in AI?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Vacuum World Problem",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q04",
+      "query": "What is the 8-Queens problem formulation?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "8-Queens Problem",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q05",
+      "query": "Explain uninformed search strategies: Breadth-First Search and Depth-First Search.",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Uninformed Search BFS DFS",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q06",
+      "query": "What is heuristic function and what makes a heuristic admissible in A* search?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Heuristic Admissibility",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q07",
+      "query": "Explain the A* search algorithm and its optimality.",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "A* Search Algorithm",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q08",
+      "query": "What is the Minimax algorithm in game playing?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Minimax Algorithm",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q09",
+      "query": "Explain Alpha-Beta pruning with an example.",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Alpha-Beta Pruning",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q10",
+      "query": "What is Propositional Logic in knowledge representation?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Propositional Logic",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q11",
+      "query": "Explain the Resolution refutation algorithm in propositional logic.",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Resolution Refutation",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q12",
+      "query": "What is Forward Chaining and Backward Chaining in inference engines?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Forward and Backward Chaining",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q13",
+      "query": "Explain the concept of First Order Predicate Logic (FOL).",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "First Order Logic",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q14",
+      "query": "What is Unification algorithm in First Order Logic?",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Unification Algorithm",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q15",
+      "query": "Explain Hill Climbing search and local maxima problem.",
+      "is_relevant": true,
+      "expected_subject_code": "CST401",
+      "expected_topic": "Hill Climbing Search",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q16",
+      "query": "What is Environmental Impact Assessment (EIA) and its primary objectives?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "EIA Objectives and Definition",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q17",
+      "query": "What are the major steps involved in the EIA process?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "EIA Process Steps",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q18",
+      "query": "Explain the Scoping process in Environmental Impact Assessment.",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Scoping in EIA",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q19",
+      "query": "Explain the Baseline Data collection in environmental impact studies.",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Baseline Data Collection",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q20",
+      "query": "What is the Ad-hoc method of EIA impact identification?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Ad-hoc Method EIA",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q21",
+      "query": "Explain the Matrix method of EIA and the Leopold Matrix.",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Leopold Matrix Method",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q22",
+      "query": "What is the Network method in Environmental Impact Assessment?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Network Method EIA",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q23",
+      "query": "Explain the Overlay method using GIS in environmental assessment.",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Overlay Method GIS",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q24",
+      "query": "What is Public Hearing in the EIA process and its significance?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Public Hearing in EIA",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q25",
+      "query": "What is an Environmental Management Plan (EMP)?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Environmental Management Plan",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q26",
+      "query": "Explain the difference between Rapid EIA and Comprehensive EIA.",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Rapid vs Comprehensive EIA",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q27",
+      "query": "What are the mitigation measures in Environmental Impact Assessment?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Mitigation Measures",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q28",
+      "query": "Explain Air Quality Impact Assessment methodology.",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Air Quality Assessment",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q29",
+      "query": "What is Environmental Clearance procedure according to EIA notification?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Environmental Clearance",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q30",
+      "query": "What is Terms of Reference (TOR) in Environmental Impact Assessment?",
+      "is_relevant": true,
+      "expected_subject_code": "CET415",
+      "expected_topic": "Terms of Reference TOR",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q31",
+      "query": "What is the difference between client-side scripting and server-side scripting?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "Client Side vs Server Side Scripting",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q32",
+      "query": "Explain the CSS Box Model with content, padding, border, and margin.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "CSS Box Model",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q33",
+      "query": "What are the differences between inline, embedded, and external CSS?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "Inline Embedded External CSS",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q34",
+      "query": "Explain CSS Selectors: class, id, attribute, and pseudo-class selectors.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "CSS Selectors",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q35",
+      "query": "What is the WebSocket protocol and how does it differ from HTTP?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "WebSocket Protocol vs HTTP",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q36",
+      "query": "Explain Document Object Model (DOM) and DOM tree navigation in JavaScript.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "DOM and Tree Navigation",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q37",
+      "query": "What is event bubbling and event capturing in JavaScript?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "Event Bubbling and Capturing",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q38",
+      "query": "Explain HTML5 semantic tags and their advantages.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "HTML5 Semantic Tags",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q39",
+      "query": "What are JavaScript Promises and async/await syntax?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "JavaScript Promises Async Await",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q40",
+      "query": "Explain Cookies vs LocalStorage vs SessionStorage in web applications.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "Cookies and LocalStorage",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q41",
+      "query": "What is AJAX and how is XMLHttpRequest used?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "AJAX and XMLHttpRequest",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q42",
+      "query": "Explain Cross-Origin Resource Sharing (CORS) mechanism.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "CORS Mechanism",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q43",
+      "query": "What is CSS Flexbox layout model and main alignment properties?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "CSS Flexbox Layout",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q44",
+      "query": "Explain RESTful API architecture principles for web services.",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "RESTful API Principles",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q45",
+      "query": "What is the HTML5 Canvas element and its drawing context?",
+      "is_relevant": true,
+      "expected_subject_code": "CST463",
+      "expected_topic": "HTML5 Canvas Element",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q46",
+      "query": "What are the Four's of Safety in industrial safety engineering?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Four's of Safety",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q47",
+      "query": "Explain Heinrich's Domino Theory of accident causation.",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Heinrich Domino Theory",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q48",
+      "query": "What is the difference between an Unsafe Act and an Unsafe Condition?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Unsafe Act and Unsafe Condition",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q49",
+      "query": "Explain the Epidemiological Theory of accident causation.",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Epidemiological Theory",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q50",
+      "query": "What are machine safeguarding principles and types of machine guards?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Machine Safeguarding Guards",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q51",
+      "query": "Explain Job Safety Analysis (JSA) procedure in industries.",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Job Safety Analysis JSA",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q52",
+      "query": "What is Hazard Identification and Risk Assessment (HIRA)?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "HIRA Risk Assessment",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q53",
+      "query": "Explain Personal Protective Equipment (PPE) categories and usage.",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "PPE Categories and Usage",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q54",
+      "query": "What is the procedure for industrial accident investigation?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Accident Investigation",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q55",
+      "query": "Explain OSHA standards and statutory safety regulations.",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "OSHA Standards and Safety Regulations",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q56",
+      "query": "What are fire prevention, classes of fire, and fire protection equipment?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Classes of Fire and Protection",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q57",
+      "query": "Explain electrical safety hazards and preventive measures in factories.",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Electrical Safety Hazards",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q58",
+      "query": "What is ergonomics in industrial safety and workplace design?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Ergonomics in Workplace",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q59",
+      "query": "Explain the elements of an Occupational Health and Safety Management System (OHSMS).",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "OHSMS Safety Management",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q60",
+      "query": "What is a Safety Audit and what are its objectives in a factory?",
+      "is_relevant": true,
+      "expected_subject_code": "MCN401",
+      "expected_topic": "Safety Audit Objectives",
+      "category": "SYLLABUS_CONCEPT"
+    },
+    {
+      "id": "Q61",
+      "query": "Explain the two-phase commit protocol in distributed database transactions.",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q62",
+      "query": "What is quantum chromodynamics and gluon interaction in particle physics?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q63",
+      "query": "How does the Carnot cycle calculate thermal efficiency in internal combustion engines?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q64",
+      "query": "Explain Byzantine fault tolerance and practical PBFT consensus algorithm.",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q65",
+      "query": "What was the feudal land tenure system in medieval Western Europe?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q66",
+      "query": "Explain the light-independent Calvin cycle reactions in photosynthesis.",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q67",
+      "query": "How does Keynesian economic theory explain aggregate demand during recessions?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q68",
+      "query": "What is the structure and replication mechanism of retroviruses like HIV?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q69",
+      "query": "Explain the sliding filament theory of skeletal muscle contraction.",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q70",
+      "query": "What were the diplomatic causes leading to the outbreak of the Peloponnesian War?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q71",
+      "query": "How do plate tectonics cause deep-focus subduction zone earthquakes?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q72",
+      "query": "Explain the manufacture of Portland cement by the dry process in chemical engineering.",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q73",
+      "query": "What is the Black-Scholes option pricing partial differential equation in finance?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q74",
+      "query": "Explain compiler instruction scheduling and loop unrolling for VLIW processors.",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q75",
+      "query": "What is supersonic flow and normal shock wave formation in compressible aerodynamics?",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "OUT_OF_DOMAIN_DISTRACTOR"
+    },
+    {
+      "id": "Q76",
+      "query": "hello",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "CONVERSATIONAL_DISTRACTOR"
+    },
+    {
+      "id": "Q77",
+      "query": "how are you today",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "CONVERSATIONAL_DISTRACTOR"
+    },
+    {
+      "id": "Q78",
+      "query": "tell me a funny joke about engineering",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "CONVERSATIONAL_DISTRACTOR"
+    },
+    {
+      "id": "Q79",
+      "query": "who is the current prime minister of Australia",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "CONVERSATIONAL_DISTRACTOR"
+    },
+    {
+      "id": "Q80",
+      "query": "write me a poem about the sunrise",
+      "is_relevant": false,
+      "expected_subject_code": null,
+      "expected_topic": null,
+      "category": "CONVERSATIONAL_DISTRACTOR"
+    }
+  ]
+}

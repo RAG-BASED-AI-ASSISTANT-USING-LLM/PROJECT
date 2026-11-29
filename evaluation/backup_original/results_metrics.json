@@ -1,0 +1,40 @@
+{
+  "evaluation_name": "PADAM Retrieval Evaluation \u2014 Standard RAG vs Hybrid RAG",
+  "dataset": "KTU S7 B.Tech Curriculum Benchmark (CST401, CET415, CST463, MCN401)",
+  "sample_size": 80,
+  "positive_sample_size": 60,
+  "negative_sample_size": 20,
+  "top_k": 4,
+  "relevance_threshold": 0.5,
+  "standard_rag": {
+    "TP": 55,
+    "FP": 20,
+    "FN": 5,
+    "TN": 0,
+    "Total": 80,
+    "Precision": 0.7333,
+    "Recall": 0.9167,
+    "Specificity": 0.0,
+    "F1": 0.8148,
+    "Accuracy": 0.6875
+  },
+  "hybrid_rag": {
+    "TP": 51,
+    "FP": 2,
+    "FN": 9,
+    "TN": 18,
+    "Total": 80,
+    "Precision": 0.9623,
+    "Recall": 0.85,
+    "Specificity": 0.9,
+    "F1": 0.9027,
+    "Accuracy": 0.8625
+  },
+  "improvement_delta": {
+    "precision": 0.229,
+    "recall": -0.0667,
+    "specificity": 0.9,
+    "f1": 0.0879,
+    "accuracy": 0.175
+  }
+}

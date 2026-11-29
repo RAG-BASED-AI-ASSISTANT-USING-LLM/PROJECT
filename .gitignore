@@ -1,0 +1,46 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.db
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sensitive / One-Off Diagnostic & Scratch Files (Never Commit)
+backend/user_inspection_report.txt
+backend/verify_leaderboard_filter.py
+backend/safe_cleanup_test_users.py
+backend/benchmark_10_runs.py
+backend/benchmark_10_runs_results.json
+backend/scratch/
+backend/scratch_*.py
+scratch/measure_*.py
+scratch/test_pipeline_run.py
+scratch/verify_*.py
